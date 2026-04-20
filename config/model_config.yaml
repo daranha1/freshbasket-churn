@@ -1,0 +1,4 @@
+echo "# Model Configuration" > config/model_config.yaml
+echo "model_type: logistic_regression" >> config/model_config.yaml
+echo "test_size: 0.2" >> config/model_config.yaml
+echo "random_state: 42" >> config/model_config.y
