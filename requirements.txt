@@ -1,1 +1,4 @@
- 
+ echo "pandas==2.1.4" >> requirements.txt
+ echo "scikit-learn==1.4.0" >> requirements.txt
+ echo "numpy==1.26.2" >> requirements.txt
+ echo "mlflow==2.10.0" >> requirements.txt
