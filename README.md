@@ -1,6 +1,5 @@
 echo "" >> README.md
-echo "Predicting 30-day customer churn using transaction, feedback, and app usage data." >> README.md
-echo "" >> README.md
-echo " ## Team" >> README.md
-echo "- You (ML Engineer)" >> README.md
-echo "- Arjun (ML Engineer)" >> README.md
+echo "## Project Structure" >> README.md
+echo "- src/preprocess.py - Data cleaning and feature engineering" >> README.md
+echo "- src/train.py - Model training (WIP)" >> README.md
+echo "- config/ - Model and pipeline configuration" >> README.md
